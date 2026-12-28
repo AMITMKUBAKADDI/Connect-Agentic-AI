@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 680" width="1360" height="680" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1360" height="680" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1360" height="68" rx="14" fill="#0F172A"/>
+  <rect x="0" y="48" width="1360" height="20" fill="#0F172A"/>
+  <text x="28" y="31" font-size="20" font-weight="700" fill="#FFFFFF">8. Dynamic UI — Cross-Route Navigation + Modal (/dashboard -&gt; /settings)</text>
+  <text x="28" y="53" font-size="12.5" fill="#CBD5E1">User is on /dashboard and asks &#x27;Open API key creation.&#x27; — navigates, waits for SettingsPage to mount, then opens the modal</text>
+  <line x1="95.0" y1="150" x2="95.0" y2="634" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="11.0" y="104" width="168" height="46" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="95.0" y="130.5" font-size="11.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">User (/dashboard)</text>
+</g>
+<line x1="329.0" y1="150" x2="329.0" y2="634" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="245.0" y="104" width="168" height="46" rx="9" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="329.0" y="130.5" font-size="11.5" font-weight="700" fill="#4C1D95" text-anchor="middle">LangGraph Agent</text>
+</g>
+<line x1="563.0" y1="150" x2="563.0" y2="634" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="479.0" y="104" width="168" height="46" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+<text x="563.0" y="130.5" font-size="11.5" font-weight="700" fill="#312E81" text-anchor="middle">UIActionExecutor</text>
+</g>
+<line x1="797.0" y1="150" x2="797.0" y2="634" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="713.0" y="104" width="168" height="46" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="797.0" y="130.5" font-size="11.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">React Router</text>
+</g>
+<line x1="1031.0" y1="150" x2="1031.0" y2="634" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="947.0" y="104" width="168" height="46" rx="9" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+<text x="1031.0" y="130.5" font-size="11.5" font-weight="700" fill="#78350F" text-anchor="middle">SettingsPage</text>
+</g>
+<line x1="1265.0" y1="150" x2="1265.0" y2="634" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="1181.0" y="104" width="168" height="46" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="1265.0" y="130.5" font-size="11.5" font-weight="700" fill="#064E3B" text-anchor="middle">ApiKeyCreateModal</text>
+</g>
+<path d="M 95.0 188.0 L 329.0 188.0" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#arrow-blue)"/>
+<rect x="114.6" y="166.0" width="194.8" height="19" rx="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="1"/>
+<text x="212.0" y="179.5" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">1. &quot;Open API key creation.&quot;</text>
+<text x="212.0" y="203.0" font-size="10" fill="#475569" text-anchor="middle">current_page = &quot;/dashboard&quot;</text>
+<path d="M 329.0 234.88888888888889 L 391.0 234.88888888888889 L 391.0 260.8888888888889 L 333.0 260.8888888888889" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<text x="403.0" y="242.88888888888889" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">2. target route != current_page</text>
+<text x="403.0" y="258.8888888888889" font-size="10.2" fill="#475569" text-anchor="start">Emit [NAVIGATE &quot;/settings&quot;, OPEN_MODAL]</text>
+<path d="M 329.0 281.77777777777777 L 563.0 281.77777777777777" fill="none" stroke="#7C3AED" stroke-width="1.9" stroke-dasharray="6,4" marker-end="url(#arrow-violet)"/>
+<rect x="335.8" y="259.77777777777777" width="220.4" height="19" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1"/>
+<text x="446.0" y="273.27777777777777" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">3. Return ordered UIAction list</text>
+<text x="446.0" y="296.77777777777777" font-size="10" fill="#475569" text-anchor="middle">2 actions: navigate first, then modal</text>
+<path d="M 563.0 328.66666666666663 L 625.0 328.66666666666663 L 625.0 354.66666666666663 L 567.0 354.66666666666663" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<text x="637.0" y="336.66666666666663" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">4. Enqueue pending modal action</text>
+<text x="637.0" y="352.66666666666663" font-size="10.2" fill="#475569" text-anchor="start">Stored under route &quot;/settings&quot; in Zustand</text>
+<path d="M 563.0 375.55555555555554 L 797.0 375.55555555555554" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#arrow-blue)"/>
+<rect x="592.2" y="353.55555555555554" width="175.60000000000002" height="19" rx="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="1"/>
+<text x="680.0" y="367.05555555555554" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">5. navigate(&quot;/settings&quot;)</text>
+<text x="680.0" y="390.55555555555554" font-size="10" fill="#475569" text-anchor="middle">Switch route via React Router</text>
+<path d="M 797.0 422.44444444444446 L 1031.0 422.44444444444446" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#arrow-blue)"/>
+<rect x="835.8" y="400.44444444444446" width="156.4" height="19" rx="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="1"/>
+<text x="914.0" y="413.94444444444446" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">6. Mount SettingsPage</text>
+<text x="914.0" y="437.44444444444446" font-size="10" fill="#475569" text-anchor="middle">Render destination route tree</text>
+<path d="M 1031.0 469.3333333333333 L 563.0 469.3333333333333" fill="none" stroke="#D97706" stroke-width="1.9" marker-end="url(#arrow-amber)"/>
+<rect x="690.0" y="447.3333333333333" width="214.0" height="19" rx="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+<text x="797.0" y="460.8333333333333" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">7. markRouteReady(&quot;/settings&quot;)</text>
+<text x="797.0" y="484.3333333333333" font-size="10" fill="#475569" text-anchor="middle">via useRegisterPageReady hook</text>
+<path d="M 563.0 516.2222222222222 L 1265.0 516.2222222222222" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<rect x="787.8" y="494.2222222222222" width="252.4" height="19" rx="9" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+<text x="914.0" y="507.7222222222222" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">8. openModal(&quot;api-key-create-modal&quot;)</text>
+<text x="914.0" y="531.2222222222222" font-size="10" fill="#475569" text-anchor="middle">Flush pending queue for /settings</text>
+<path d="M 1265.0 563.1111111111111 L 95.0 563.1111111111111" fill="none" stroke="#059669" stroke-width="1.9" stroke-dasharray="6,4" marker-end="url(#arrow-green)"/>
+<rect x="579.4" y="541.1111111111111" width="201.20000000000002" height="19" rx="9" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+<text x="680.0" y="554.6111111111111" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">9. Navigated + modal opened!</text>
+<text x="680.0" y="578.1111111111111" font-size="10" fill="#475569" text-anchor="middle">Seamless single-command UX</text>
+</svg>

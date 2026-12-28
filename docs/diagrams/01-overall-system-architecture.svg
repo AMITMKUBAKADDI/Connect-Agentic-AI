@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 820" width="1380" height="820" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1380" height="820" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1380" height="68" rx="14" fill="#0F172A"/>
+  <rect x="0" y="48" width="1380" height="20" fill="#0F172A"/>
+  <text x="28" y="31" font-size="20" font-weight="700" fill="#FFFFFF">1. Overall System Architecture — RVCE Connect AI</text>
+  <text x="28" y="53" font-size="12.5" fill="#CBD5E1">Free-tier architecture across Vercel Hobby (React SPA), Render Free (FastAPI + LangGraph), Supabase Free (Auth/Storage/Postgres), and optional Gemini API</text>
+  <g><rect x="36" y="102" width="740" height="200" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="6,4" fill-opacity="0.65"/><rect x="48" y="90" width="375.59999999999997" height="24" rx="12" fill="#1D4ED8"/><text x="61" y="106" font-size="11.5" font-weight="700" fill="#FFFFFF">USER BROWSER  (Vercel Hobby — Free Static SPA)</text></g>
+<g filter="url(#shadow)">
+<rect x="58" y="132" width="215" height="130" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="58" y="132" width="215" height="28" rx="10" fill="#1D4ED8"/>
+<rect x="58" y="150" width="215" height="10" fill="#1D4ED8"/>
+<text x="70" y="150.5" font-size="12" font-weight="700" fill="#FFFFFF">React SPA</text>
+<text x="70" y="180.0" font-size="11" fill="#334155">Vite + TypeScript</text>
+<text x="70" y="196.5" font-size="11" fill="#334155">Tailwind CSS + shadcn/ui</text>
+<text x="70" y="213.0" font-size="11" fill="#334155">React Router + RHF + Zod</text>
+<text x="70" y="229.5" font-size="11" fill="#334155">Protected Routes</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="298" y="132" width="215" height="130" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="298" y="132" width="215" height="28" rx="10" fill="#1D4ED8"/>
+<rect x="298" y="150" width="215" height="10" fill="#1D4ED8"/>
+<text x="310" y="150.5" font-size="12" font-weight="700" fill="#FFFFFF">Zustand Store</text>
+<text x="310" y="180.0" font-size="11" fill="#334155">Global UI &amp; Modal State</text>
+<text x="310" y="196.5" font-size="11" fill="#334155">React Component Registry</text>
+<text x="310" y="213.0" font-size="11" fill="#334155">Pending Action Queue</text>
+<text x="310" y="229.5" font-size="11" fill="#334155">Agent Drawer State</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="538" y="132" width="215" height="130" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="538" y="132" width="215" height="28" rx="10" fill="#1D4ED8"/>
+<rect x="538" y="150" width="215" height="10" fill="#1D4ED8"/>
+<text x="550" y="150.5" font-size="12" font-weight="700" fill="#FFFFFF">TanStack Query</text>
+<text x="550" y="180.0" font-size="11" fill="#334155">Axios API Client</text>
+<text x="550" y="196.5" font-size="11" fill="#334155">Bearer JWT Interceptor</text>
+<text x="550" y="213.0" font-size="11" fill="#334155">Cold-Start Retry Logic</text>
+<text x="550" y="229.5" font-size="11" fill="#334155">Cache Invalidation</text>
+</g>
+<path d="M 273 197 L 298 197" fill="none" stroke="#2563EB" stroke-width="1.9" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+<path d="M 513 197 L 538 197" fill="none" stroke="#2563EB" stroke-width="1.9" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+<g><rect x="846" y="102" width="498" height="200" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8" stroke-dasharray="6,4" fill-opacity="0.65"/><rect x="858" y="90" width="314.8" height="24" rx="12" fill="#6D28D9"/><text x="871" y="106" font-size="11.5" font-weight="700" fill="#FFFFFF">EXTERNAL APIs  (Optional / Authorized)</text></g>
+<g filter="url(#shadow)">
+<rect x="868" y="132" width="215" height="130" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="868" y="132" width="215" height="28" rx="10" fill="#6D28D9"/>
+<rect x="868" y="150" width="215" height="10" fill="#6D28D9"/>
+<rect x="1031" y="138" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="1053.0" y="150" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI</text>
+<text x="880" y="150.5" font-size="12" font-weight="700" fill="#FFFFFF">Google Gemini API</text>
+<text x="880" y="180.0" font-size="11" fill="#334155">LLM Tool Calling (Phase 2)</text>
+<text x="880" y="196.5" font-size="11" fill="#334155">Intent Classification</text>
+<text x="880" y="213.0" font-size="11" fill="#334155">Ambiguous PDF Fallback</text>
+<text x="880" y="229.5" font-size="11" fill="#334155">(Only when needed)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1108" y="132" width="215" height="130" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+<rect x="1108" y="132" width="215" height="28" rx="10" fill="#B45309"/>
+<rect x="1108" y="150" width="215" height="10" fill="#B45309"/>
+<rect x="1271" y="138" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="1293.0" y="150" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">SAFE</text>
+<text x="1120" y="150.5" font-size="12" font-weight="700" fill="#FFFFFF">LinkedIn Integration</text>
+<text x="1120" y="180.0" font-size="11" fill="#334155">Authorized LinkedIn API</text>
+<text x="1120" y="196.5" font-size="11" fill="#334155">OR Human-in-the-Loop</text>
+<text x="1120" y="213.0" font-size="11" fill="#334155">Provider Interface (ABC)</text>
+<text x="1120" y="229.5" font-size="11" fill="#334155">No scraping / no bots</text>
+</g>
+<g><rect x="36" y="378" width="740" height="396" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8" stroke-dasharray="6,4" fill-opacity="0.65"/><rect x="48" y="366" width="451.59999999999997" height="24" rx="12" fill="#4338CA"/><text x="61" y="382" font-size="11.5" font-weight="700" fill="#FFFFFF">RENDER FREE WEB SERVICE  (FastAPI — 0.1 CPU, 512 MB RAM)</text></g>
+<g filter="url(#shadow)">
+<rect x="58" y="408" width="330" height="108" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="58" y="408" width="330" height="28" rx="10" fill="#4338CA"/>
+<rect x="58" y="426" width="330" height="10" fill="#4338CA"/>
+<rect x="336" y="414" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="358.0" y="426" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AUTH</text>
+<text x="70" y="426.5" font-size="12" font-weight="700" fill="#FFFFFF">JWT Auth &amp; Security Middleware</text>
+<text x="70" y="456.0" font-size="11" fill="#334155">PyJWT + JWKS (ES256/RS256) or HS256</text>
+<text x="70" y="472.5" font-size="11" fill="#334155">Verify signature, iss, aud, exp -&gt; sub</text>
+<text x="70" y="489.0" font-size="11" fill="#334155">CORS + slowapi Rate Limiter</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="422" y="408" width="330" height="108" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="422" y="408" width="330" height="28" rx="10" fill="#4338CA"/>
+<rect x="422" y="426" width="330" height="10" fill="#4338CA"/>
+<text x="434" y="426.5" font-size="12" font-weight="700" fill="#FFFFFF">FastAPI REST Routers (/api/v1)</text>
+<text x="434" y="456.0" font-size="11" fill="#334155">Documents | Students | Colleges</text>
+<text x="434" y="472.5" font-size="11" fill="#334155">Matches | Connections | Reports</text>
+<text x="434" y="489.0" font-size="11" fill="#334155">Jobs | Capabilities | Agent | Audit</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="58" y="548" width="330" height="198" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="58" y="548" width="330" height="28" rx="10" fill="#4338CA"/>
+<rect x="58" y="566" width="330" height="10" fill="#4338CA"/>
+<rect x="336" y="554" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="358.0" y="566" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">P1</text>
+<text x="70" y="566.5" font-size="12" font-weight="700" fill="#FFFFFF">Phase 1: Networking Services</text>
+<text x="70" y="596.0" font-size="11" fill="#334155">• Extraction: PyMuPDF / pdfplumber</text>
+<text x="70" y="612.5" font-size="11" fill="#334155">  openpyxl / xlrd (no pandas in MVP)</text>
+<text x="70" y="629.0" font-size="11" fill="#334155">• Normalizer + College Alias Lookup</text>
+<text x="70" y="645.5" font-size="11" fill="#334155">• College-First Matching Engine</text>
+<text x="70" y="662.0" font-size="11" fill="#334155">• LinkedInProvider Abstraction</text>
+<text x="70" y="678.5" font-size="11" fill="#334155">• Connection Workflow (12 statuses)</text>
+<text x="70" y="695.0" font-size="11" fill="#334155">• 4-Sheet Excel Report Generator</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="422" y="548" width="330" height="198" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="422" y="548" width="330" height="28" rx="10" fill="#6D28D9"/>
+<rect x="422" y="566" width="330" height="10" fill="#6D28D9"/>
+<rect x="700" y="554" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="722.0" y="566" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">P2</text>
+<text x="434" y="566.5" font-size="12" font-weight="700" fill="#FFFFFF">Phase 2: Agentic AI Engine</text>
+<text x="434" y="596.0" font-size="11" fill="#334155">• Single LangGraph StateGraph</text>
+<text x="434" y="612.5" font-size="11" fill="#334155">• 3 Generic Dynamic Tools:</text>
+<text x="434" y="629.0" font-size="11" fill="#334155">  discover / get_details / execute</text>
+<text x="434" y="645.5" font-size="11" fill="#334155">• Policy &amp; Permission Re-check Gate</text>
+<text x="434" y="662.0" font-size="11" fill="#334155">• Human Approval interrupt()</text>
+<text x="434" y="678.5" font-size="11" fill="#334155">• Typed UIAction JSON Generator</text>
+<text x="434" y="695.0" font-size="11" fill="#334155">• Audit Logging per Execution</text>
+</g>
+<path d="M 388 462 L 422 462" fill="none" stroke="#4F46E5" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 510 516 L 260 548" fill="none" stroke="#4F46E5" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 600 516 L 600 548" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<g><rect x="846" y="378" width="498" height="396" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8" stroke-dasharray="6,4" fill-opacity="0.65"/><rect x="858" y="366" width="383.2" height="24" rx="12" fill="#047857"/><text x="871" y="382" font-size="11.5" font-weight="700" fill="#FFFFFF">SUPABASE FREE TIER  (Auth + Storage + Postgres)</text></g>
+<g filter="url(#shadow)">
+<rect x="868" y="408" width="454" height="96" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="868" y="408" width="454" height="28" rx="10" fill="#047857"/>
+<rect x="868" y="426" width="454" height="10" fill="#047857"/>
+<rect x="1270" y="414" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="1292.0" y="426" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">JWT</text>
+<text x="880" y="426.5" font-size="12" font-weight="700" fill="#FFFFFF">Supabase Auth</text>
+<text x="880" y="456.0" font-size="11" fill="#334155">Email Sign-up, Email Verification, Login, Logout, Password Reset</text>
+<text x="880" y="472.5" font-size="11" fill="#334155">Issues signed JWTs (sub = user_id) -&gt; auto-creates profiles row</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="868" y="524" width="454" height="96" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="868" y="524" width="454" height="28" rx="10" fill="#047857"/>
+<rect x="868" y="542" width="454" height="10" fill="#047857"/>
+<rect x="1267.5" y="530" width="46.5" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="1290.75" y="542" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">FILES</text>
+<text x="880" y="542.5" font-size="12" font-weight="700" fill="#FFFFFF">Supabase Storage  (Private Buckets)</text>
+<text x="880" y="572.0" font-size="11" fill="#334155">rvce-documents  (uploaded PDF / .xlsx / .xls)</text>
+<text x="880" y="588.5" font-size="11" fill="#334155">rvce-reports    (generated 4-sheet .xlsx status reports)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="868" y="640" width="454" height="110" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="868" y="640" width="454" height="28" rx="10" fill="#047857"/>
+<rect x="868" y="658" width="454" height="10" fill="#047857"/>
+<rect x="1270" y="646" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="1292.0" y="658" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DB</text>
+<text x="880" y="658.5" font-size="12" font-weight="700" fill="#FFFFFF">PostgreSQL 15+  (pg_trgm + RLS Enabled)</text>
+<text x="880" y="688.0" font-size="11" fill="#334155">19 App Tables  |  College-First CHECK Constraints &amp; Triggers</text>
+<text x="880" y="704.5" font-size="11" fill="#334155">Dynamic Capability Registry  |  Audit Logs  |  Status History</text>
+<text x="880" y="721.0" font-size="11" fill="#334155">LangGraph Checkpointer Tables  (Phase 2 persistent state)</text>
+</g>
+<path d="M 165 262 L 165 332 L 960 332 L 960 408" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="741.024" y="322" width="133.952" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="808" y="335.2" font-size="10.2" font-weight="600" fill="#065F46" text-anchor="middle">Sign up / Login / JWT</text></g>
+<path d="M 645 262 L 645 316 L 222 316 L 222 408" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#arrow-blue)"/>
+<g><rect x="325.18399999999997" y="306" width="219.632" height="19" rx="9.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/><text x="435" y="319.2" font-size="10.2" font-weight="600" fill="#1E3A8A" text-anchor="middle">HTTPS + Bearer JWT  /  UIAction JSON</text></g>
+<path d="M 388 572 L 868 572" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="771.74" y="562" width="72.52000000000001" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="808" y="575.2" font-size="9.5" font-weight="600" fill="#065F46" text-anchor="middle">Signed URLs</text></g>
+<path d="M 388 712 L 868 712" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="774.4" y="702" width="67.2" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="808" y="715.2" font-size="9.5" font-weight="600" fill="#065F46" text-anchor="middle">SQLAlchemy</text></g>
+<path d="M 752 678 L 868 678" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<g><rect x="772.664" y="668" width="70.672" height="19" rx="9.5" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1"/><text x="808" y="681.2" font-size="9.2" font-weight="600" fill="#5B21B6" text-anchor="middle">Checkpoints</text></g>
+<path d="M 752 595 L 812 595 L 812 245 L 868 245" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<g><rect x="794.0" y="455" width="36" height="19" rx="9.5" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1"/><text x="812" y="468.2" font-size="9.3" font-weight="600" fill="#5B21B6" text-anchor="middle">LLM</text></g>
+<path d="M 260 548 L 260 526 L 826 526 L 826 286 L 1215 286 L 1215 262" fill="none" stroke="#D97706" stroke-width="1.9" stroke-dasharray="6,4" marker-end="url(#arrow-amber)"/>
+<g><rect x="998.2" y="276" width="173.60000000000002" height="19" rx="9.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/><text x="1085" y="289.2" font-size="9.5" font-weight="600" fill="#92400E" text-anchor="middle">Provider Interface (API / HIL)</text></g>
+<text x="36" y="800" font-size="11" fill="#475569">Legend:  Solid lines = primary runtime flows   |   Dashed amber = authorized/human-in-the-loop provider boundary   |   All secrets stay strictly on Render backend.</text>
+</svg>

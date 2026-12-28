@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 840" width="1400" height="840" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1400" height="840" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1400" height="68" rx="14" fill="#0F172A"/>
+  <rect x="0" y="48" width="1400" height="20" fill="#0F172A"/>
+  <text x="28" y="31" font-size="20" font-weight="700" fill="#FFFFFF">3. Phase 2 — Agentic AI &amp; Dynamic UI Automation Architecture</text>
+  <text x="28" y="53" font-size="12.5" fill="#CBD5E1">Gemini + single modular LangGraph agent with metadata-driven capability discovery, double permission checks, human approval pauses, and safe UI actions</text>
+  <g filter="url(#shadow)">
+<rect x="40" y="102" width="340" height="74" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="210.0" y="134.5" font-size="11.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">User Natural-Language Message</text>
+<text x="210.0" y="150.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">+ current_page, current_module, thread_id</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="430" y="102" width="240" height="74" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+<text x="550.0" y="134.5" font-size="11.5" font-weight="700" fill="#312E81" text-anchor="middle">POST /api/v1/agent/chat</text>
+<text x="550.0" y="150.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">FastAPI Endpoint</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="720" y="102" width="310" height="74" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="875.0" y="134.5" font-size="11.5" font-weight="700" fill="#064E3B" text-anchor="middle">JWT &amp; Ownership Check</text>
+<text x="875.0" y="150.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">Verify sub == conversation.user_id</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1080" y="102" width="280" height="74" rx="9" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="1220.0" y="134.5" font-size="11.5" font-weight="700" fill="#4C1D95" text-anchor="middle">LangGraph Entry</text>
+<text x="1220.0" y="150.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">Single Modular StateGraph</text>
+</g>
+<path d="M 380 139 L 430 139" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#arrow-blue)"/>
+<path d="M 670 139 L 720 139" fill="none" stroke="#4F46E5" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 1030 139 L 1080 139" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="40" y="224" width="960" height="444" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8" stroke-dasharray="6,4" fill-opacity="0.65"/><rect x="52" y="212" width="421.2" height="24" rx="12" fill="#6D28D9"/><text x="65" y="228" font-size="11.5" font-weight="700" fill="#FFFFFF">LANGGRAPH SINGLE-AGENT STATEGRAPH  (8 Modular Nodes)</text></g>
+<g filter="url(#shadow)">
+<rect x="68" y="260" width="206" height="106" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="68" y="260" width="206" height="28" rx="10" fill="#4338CA"/>
+<rect x="68" y="278" width="206" height="10" fill="#4338CA"/>
+<text x="80" y="278.5" font-size="12" font-weight="700" fill="#FFFFFF">1. context_init</text>
+<text x="80" y="308.0" font-size="11" fill="#334155">Load user profile,</text>
+<text x="80" y="324.5" font-size="11" fill="#334155">role, permissions,</text>
+<text x="80" y="341.0" font-size="11" fill="#334155">current route</text>
+</g>
+<path d="M 274 313 L 300 313" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<g filter="url(#shadow)">
+<rect x="300" y="260" width="206" height="106" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="300" y="260" width="206" height="28" rx="10" fill="#6D28D9"/>
+<rect x="300" y="278" width="206" height="10" fill="#6D28D9"/>
+<text x="312" y="278.5" font-size="12" font-weight="700" fill="#FFFFFF">2. intent_classify</text>
+<text x="312" y="308.0" font-size="11" fill="#334155">Gemini classifies</text>
+<text x="312" y="324.5" font-size="11" fill="#334155">user goal &amp;</text>
+<text x="312" y="341.0" font-size="11" fill="#334155">checks ambiguity</text>
+</g>
+<path d="M 506 313 L 532 313" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<g filter="url(#shadow)">
+<rect x="532" y="260" width="206" height="106" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="532" y="260" width="206" height="28" rx="10" fill="#6D28D9"/>
+<rect x="532" y="278" width="206" height="10" fill="#6D28D9"/>
+<text x="544" y="278.5" font-size="12" font-weight="700" fill="#FFFFFF">3. discover_capabilities</text>
+<text x="544" y="308.0" font-size="11" fill="#334155">Query Capability</text>
+<text x="544" y="324.5" font-size="11" fill="#334155">Registry via pg_trgm</text>
+<text x="544" y="341.0" font-size="11" fill="#334155">+ route/module boost</text>
+</g>
+<path d="M 738 313 L 764 313" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<g filter="url(#shadow)">
+<rect x="764" y="260" width="206" height="106" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="764" y="260" width="206" height="28" rx="10" fill="#6D28D9"/>
+<rect x="764" y="278" width="206" height="10" fill="#6D28D9"/>
+<text x="776" y="278.5" font-size="12" font-weight="700" fill="#FFFFFF">4. select_capability</text>
+<text x="776" y="308.0" font-size="11" fill="#334155">get_capability_details</text>
+<text x="776" y="324.5" font-size="11" fill="#334155">Bind typed args via</text>
+<text x="776" y="341.0" font-size="11" fill="#334155">JSON Schema</text>
+</g>
+<path d="M 867 366 L 867 418" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<g filter="url(#shadow)">
+<rect x="68" y="418" width="206" height="114" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="68" y="418" width="206" height="28" rx="10" fill="#4338CA"/>
+<rect x="68" y="436" width="206" height="10" fill="#4338CA"/>
+<text x="80" y="436.5" font-size="12" font-weight="700" fill="#FFFFFF">8. response_generate</text>
+<text x="80" y="466.0" font-size="11" fill="#334155">Grounded summary</text>
+<text x="80" y="482.5" font-size="11" fill="#334155">Write audit_logs</text>
+<text x="80" y="499.0" font-size="11" fill="#334155">Return payload</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="300" y="418" width="206" height="114" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="300" y="418" width="206" height="28" rx="10" fill="#1D4ED8"/>
+<rect x="300" y="436" width="206" height="10" fill="#1D4ED8"/>
+<text x="312" y="436.5" font-size="12" font-weight="700" fill="#FFFFFF">7. generate_ui_action</text>
+<text x="312" y="466.0" font-size="11" fill="#334155">Emit typed UIAction</text>
+<text x="312" y="482.5" font-size="11" fill="#334155">NAVIGATE / OPEN_MODAL</text>
+<text x="312" y="499.0" font-size="11" fill="#334155">SELECT_TAB / etc.</text>
+</g>
+<path d="M 300 475 L 274 475" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="532" y="418" width="206" height="114" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="532" y="418" width="206" height="28" rx="10" fill="#047857"/>
+<rect x="532" y="436" width="206" height="10" fill="#047857"/>
+<text x="544" y="436.5" font-size="12" font-weight="700" fill="#FFFFFF">6. execute_capability</text>
+<text x="544" y="466.0" font-size="11" fill="#334155">Run approved Python</text>
+<text x="544" y="482.5" font-size="11" fill="#334155">handler OR skip</text>
+<text x="544" y="499.0" font-size="11" fill="#334155">if UI-only action</text>
+</g>
+<path d="M 532 475 L 506 475" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="764" y="418" width="206" height="114" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+<rect x="764" y="418" width="206" height="28" rx="10" fill="#B45309"/>
+<rect x="764" y="436" width="206" height="10" fill="#B45309"/>
+<text x="776" y="436.5" font-size="12" font-weight="700" fill="#FFFFFF">5. policy_&amp;_perm_gate</text>
+<text x="776" y="466.0" font-size="11" fill="#334155">Re-verify role, perms,</text>
+<text x="776" y="482.5" font-size="11" fill="#334155">version, risk_level</text>
+<text x="776" y="499.0" font-size="11" fill="#334155">interrupt() if sensitive</text>
+</g>
+<path d="M 764 475 L 738 475" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g><rect x="733.0" y="446" width="36" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="751" y="459.2" font-size="9.5" font-weight="600" fill="#065F46" text-anchor="middle">OK</text></g>
+<g filter="url(#shadow)">
+<rect x="740" y="566" width="232" height="82" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+<rect x="740" y="566" width="232" height="28" rx="10" fill="#B45309"/>
+<rect x="740" y="584" width="232" height="10" fill="#B45309"/>
+<rect x="917.5" y="572" width="46.5" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="940.75" y="584" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">PAUSE</text>
+<text x="752" y="584.5" font-size="12" font-weight="700" fill="#FFFFFF">Human Approval Pause</text>
+<text x="752" y="614.0" font-size="11" fill="#334155">agent_pending_approvals row</text>
+<text x="752" y="630.5" font-size="11" fill="#334155">POST /agent/approvals/{id}/decision</text>
+</g>
+<path d="M 896 532 L 896 566" fill="none" stroke="#D97706" stroke-width="1.9" marker-end="url(#arrow-amber)"/>
+<g><rect x="890.968" y="539" width="78.06400000000001" height="19" rx="9.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/><text x="930" y="552.2" font-size="8.8" font-weight="600" fill="#92400E" text-anchor="middle">Needs confirm</text></g>
+<path d="M 812 566 L 812 532" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="741.288" y="539" width="53.42400000000001" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="768" y="552.2" font-size="8.8" font-weight="600" fill="#065F46" text-anchor="middle">Approved</text></g>
+<path d="M 764 532 L 764 606 L 171 606 L 171 532" fill="none" stroke="#E11D48" stroke-width="1.9" stroke-dasharray="6,4" marker-end="url(#arrow-rose)"/>
+<g><rect x="304.592" y="596" width="326.8160000000001" height="19" rx="9.5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/><text x="468" y="609.2" font-size="9.8" font-weight="600" fill="#9F1239" text-anchor="middle">Denied / Invalid / Version Mismatch -&gt; Safe Error Message</text></g>
+<g filter="url(#shadow)">
+<rect x="1046" y="240" width="314" height="134" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="1046" y="240" width="314" height="28" rx="10" fill="#047857"/>
+<rect x="1046" y="258" width="314" height="10" fill="#047857"/>
+<rect x="1308" y="246" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="1330.0" y="258" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DB</text>
+<text x="1058" y="258.5" font-size="12" font-weight="700" fill="#FFFFFF">LangGraph Checkpointer</text>
+<text x="1058" y="288.0" font-size="11" fill="#334155">AsyncPostgresSaver (psycopg3)</text>
+<text x="1058" y="304.5" font-size="11" fill="#334155">Stored in Supabase PostgreSQL</text>
+<text x="1058" y="321.0" font-size="11" fill="#334155">Scoped by user_id:conversation_id</text>
+<text x="1058" y="337.5" font-size="11" fill="#334155">LANGGRAPH_STRICT_MSGPACK=true</text>
+<text x="1058" y="354.0" font-size="11" fill="#334155">Pruned after 30 days inactive</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1046" y="408" width="314" height="126" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="1046" y="408" width="314" height="28" rx="10" fill="#047857"/>
+<rect x="1046" y="426" width="314" height="10" fill="#047857"/>
+<rect x="1308" y="414" width="44" height="16" rx="8" fill="rgba(255,255,255,0.22)"/>
+<text x="1330.0" y="426" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">REG</text>
+<text x="1058" y="426.5" font-size="12" font-weight="700" fill="#FFFFFF">Dynamic Capability Registry</text>
+<text x="1058" y="456.0" font-size="11" fill="#334155">capabilities &amp; capability_versions</text>
+<text x="1058" y="472.5" font-size="11" fill="#334155">metadata + input_schema + perms</text>
+<text x="1058" y="489.0" font-size="11" fill="#334155">pg_trgm fuzzy discovery</text>
+<text x="1058" y="505.5" font-size="11" fill="#334155">No hardcoded tool per button!</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1046" y="566" width="314" height="102" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+<rect x="1046" y="566" width="314" height="28" rx="10" fill="#6D28D9"/>
+<rect x="1046" y="584" width="314" height="10" fill="#6D28D9"/>
+<text x="1058" y="584.5" font-size="12" font-weight="700" fill="#FFFFFF">3 Generic Dynamic Tools</text>
+<text x="1058" y="614.0" font-size="11" font-family="'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" fill="#334155">1. discover_capabilities(query)</text>
+<text x="1058" y="630.5" font-size="11" font-family="'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" fill="#334155">2. get_capability_details(id)</text>
+<text x="1058" y="647.0" font-size="11" font-family="'Cascadia Code', 'Consolas', 'SFMono-Regular', monospace" fill="#334155">3. execute_capability(id, ver, args)</text>
+</g>
+<path d="M 1220 176 L 1220 202 L 171 202 L 171 260" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<path d="M 1000 310 L 1046 310" fill="none" stroke="#059669" stroke-width="1.9" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)"/>
+<path d="M 1000 468 L 1046 468" fill="none" stroke="#059669" stroke-width="1.9" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)"/>
+<g filter="url(#shadow)">
+<rect x="40" y="716" width="620" height="88" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+<text x="350.0" y="747.5" font-size="11.5" font-weight="700" fill="#312E81" text-anchor="middle">Structured JSON Response from Backend</text>
+<text x="350.0" y="763.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">{ message, ui_actions[], pending_approval?, audit_id }</text>
+<text x="350.0" y="779.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">Zero raw SQL / JS / Python / shell execution ever allowed</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="720" y="716" width="640" height="88" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="1040.0" y="747.5" font-size="11.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">Frontend UIActionExecutor (Zustand + React Component Registry)</text>
+<text x="1040.0" y="763.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">Validates action_type, registered component_id &amp; version</text>
+<text x="1040.0" y="779.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">Same route? Open directly  |  Different route? Navigate -&gt; Wait ready -&gt; Execute</text>
+</g>
+<path d="M 140 532 L 140 716" fill="none" stroke="#4F46E5" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 660 760 L 720 760" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#arrow-blue)"/>
+</svg>

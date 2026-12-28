@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1280" height="560" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1280" height="68" rx="14" fill="#0F172A"/>
+  <rect x="0" y="48" width="1280" height="20" fill="#0F172A"/>
+  <text x="28" y="31" font-size="20" font-weight="700" fill="#FFFFFF">7. Dynamic UI — Same-Route Modal Sequence (/settings)</text>
+  <text x="28" y="53" font-size="12.5" fill="#CBD5E1">User is already on /settings and asks &#x27;Open API key creation.&#x27; — opens modal directly with ZERO unnecessary navigation</text>
+  <line x1="95.0" y1="150" x2="95.0" y2="514" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="10.700000000000003" y="104" width="168.6" height="46" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="95.0" y="130.5" font-size="11.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">User (on /settings)</text>
+</g>
+<line x1="458.3333333333333" y1="150" x2="458.3333333333333" y2="514" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="374.3333333333333" y="104" width="168" height="46" rx="9" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="458.3333333333333" y="130.5" font-size="11.5" font-weight="700" fill="#4C1D95" text-anchor="middle">LangGraph Agent</text>
+</g>
+<line x1="821.6666666666666" y1="150" x2="821.6666666666666" y2="514" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="711.4666666666666" y="104" width="220.4" height="46" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+<text x="821.6666666666666" y="130.5" font-size="11.5" font-weight="700" fill="#312E81" text-anchor="middle">UIActionExecutor (Zustand)</text>
+</g>
+<line x1="1185.0" y1="150" x2="1185.0" y2="514" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<g filter="url(#shadow)">
+<rect x="1101.0" y="104" width="168" height="46" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="1185.0" y="130.5" font-size="11.5" font-weight="700" fill="#064E3B" text-anchor="middle">ApiKeyCreateModal</text>
+</g>
+<path d="M 95.0 188.0 L 458.3333333333333 188.0" fill="none" stroke="#2563EB" stroke-width="1.9" marker-end="url(#arrow-blue)"/>
+<rect x="179.26666666666662" y="166.0" width="194.8" height="19" rx="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="1"/>
+<text x="276.66666666666663" y="179.5" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">1. &quot;Open API key creation.&quot;</text>
+<text x="276.66666666666663" y="203.0" font-size="10" fill="#475569" text-anchor="middle">current_page = &quot;/settings&quot;</text>
+<path d="M 458.3333333333333 231.14285714285714 L 520.3333333333333 231.14285714285714 L 520.3333333333333 257.1428571428571 L 462.3333333333333 257.1428571428571" fill="none" stroke="#7C3AED" stroke-width="1.9" marker-end="url(#arrow-violet)"/>
+<text x="532.3333333333333" y="239.14285714285714" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">2. discover_capabilities()</text>
+<text x="532.3333333333333" y="255.14285714285714" font-size="10.2" fill="#475569" text-anchor="start">Found settings.api_key.open_modal (route=&quot;/settings&quot;)</text>
+<path d="M 458.3333333333333 274.2857142857143 L 520.3333333333333 274.2857142857143 L 520.3333333333333 300.2857142857143 L 462.3333333333333 300.2857142857143" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<text x="532.3333333333333" y="282.2857142857143" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">3. target route == current_page</text>
+<text x="532.3333333333333" y="298.2857142857143" font-size="10.2" fill="#475569" text-anchor="start">Skip NAVIGATE — emit OPEN_MODAL only!</text>
+<path d="M 458.3333333333333 317.42857142857144 L 821.6666666666666 317.42857142857144" fill="none" stroke="#7C3AED" stroke-width="1.9" stroke-dasharray="6,4" marker-end="url(#arrow-violet)"/>
+<rect x="539.4" y="295.42857142857144" width="201.20000000000002" height="19" rx="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1"/>
+<text x="640.0" y="308.92857142857144" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">4. Emit UIAction: OPEN_MODAL</text>
+<text x="640.0" y="332.42857142857144" font-size="10" fill="#475569" text-anchor="middle">target=&quot;api-key-create-modal&quot;, capability_version=1</text>
+<path d="M 821.6666666666666 360.57142857142856 L 883.6666666666666 360.57142857142856 L 883.6666666666666 386.57142857142856 L 825.6666666666666 386.57142857142856" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<text x="895.6666666666666" y="368.57142857142856" font-size="11.2" font-weight="700" fill="#0F172A" text-anchor="start">5. Validate version &amp; registry lookup</text>
+<text x="895.6666666666666" y="384.57142857142856" font-size="10.2" fill="#475569" text-anchor="start">Confirm component_id exists and matches version</text>
+<path d="M 821.6666666666666 403.7142857142857 L 1185.0 403.7142857142857" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<rect x="877.1333333333332" y="381.7142857142857" width="252.4" height="19" rx="9" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+<text x="1003.3333333333333" y="395.2142857142857" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">6. openModal(&quot;api-key-create-modal&quot;)</text>
+<text x="1003.3333333333333" y="418.7142857142857" font-size="10" fill="#475569" text-anchor="middle">Zustand activates modal state</text>
+<path d="M 1185.0 446.8571428571429 L 95.0 446.8571428571429" fill="none" stroke="#059669" stroke-width="1.9" stroke-dasharray="6,4" marker-end="url(#arrow-green)"/>
+<rect x="552.2" y="424.8571428571429" width="175.60000000000002" height="19" rx="9" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+<text x="640.0" y="438.3571428571429" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="middle">7. Modal opens instantly</text>
+<text x="640.0" y="461.8571428571429" font-size="10" fill="#475569" text-anchor="middle">No route reload or flicker</text>
+</svg>

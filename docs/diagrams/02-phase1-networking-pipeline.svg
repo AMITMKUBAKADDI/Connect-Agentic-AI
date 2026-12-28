@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 585" width="1400" height="585" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1400" height="585" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1400" height="68" rx="14" fill="#0F172A"/>
+  <rect x="0" y="48" width="1400" height="20" fill="#0F172A"/>
+  <text x="28" y="31" font-size="20" font-weight="700" fill="#FFFFFF">2. Phase 1 — Student Networking &amp; Document Extraction Pipeline</text>
+  <text x="28" y="53" font-size="12.5" fill="#CBD5E1">Strict layered flow: Router -&gt; Service -&gt; Domain Engine -&gt; Repository -&gt; Database/Storage (no business logic inside route handlers)</text>
+  <g filter="url(#shadow)">
+<rect x="40" y="128" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="40" y="128" width="232" height="28" rx="10" fill="#1D4ED8"/>
+<rect x="40" y="146" width="232" height="10" fill="#1D4ED8"/>
+<text x="52" y="146.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 1: Upload Document</text>
+<text x="52" y="176.0" font-size="11" fill="#334155">POST /documents/upload</text>
+<text x="52" y="192.5" font-size="11" fill="#334155">PDF / .xlsx / .xls</text>
+<text x="52" y="209.0" font-size="11" fill="#334155">Placement records</text>
+</g>
+<path d="M 272 193.0 L 312 193.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="312" y="128" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="312" y="128" width="232" height="28" rx="10" fill="#1D4ED8"/>
+<rect x="312" y="146" width="232" height="10" fill="#1D4ED8"/>
+<text x="324" y="146.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 2: Validate File</text>
+<text x="324" y="176.0" font-size="11" fill="#334155">MIME &amp; extension check</text>
+<text x="324" y="192.5" font-size="11" fill="#334155">Magic bytes + size &lt;= 10 MB</text>
+<text x="324" y="209.0" font-size="11" fill="#334155">SHA-256 checksum</text>
+</g>
+<path d="M 544 193.0 L 584 193.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="584" y="128" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="584" y="128" width="232" height="28" rx="10" fill="#047857"/>
+<rect x="584" y="146" width="232" height="10" fill="#047857"/>
+<text x="596" y="146.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 3: Store Raw File</text>
+<text x="596" y="176.0" font-size="11" fill="#334155">Private Supabase Storage</text>
+<text x="596" y="192.5" font-size="11" fill="#334155">rvce-documents bucket</text>
+<text x="596" y="209.0" font-size="11" fill="#334155">{user_id}/{doc_id}/file</text>
+</g>
+<path d="M 816 193.0 L 856 193.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="856" y="128" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="856" y="128" width="232" height="28" rx="10" fill="#047857"/>
+<rect x="856" y="146" width="232" height="10" fill="#047857"/>
+<text x="868" y="146.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 4: Create Job Record</text>
+<text x="868" y="176.0" font-size="11" fill="#334155">processing_jobs row</text>
+<text x="868" y="192.5" font-size="11" fill="#334155">status = QUEUED</text>
+<text x="868" y="209.0" font-size="11" fill="#334155">Idempotency key saved</text>
+</g>
+<path d="M 1088 193.0 L 1128 193.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="1128" y="128" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="1128" y="128" width="232" height="28" rx="10" fill="#4338CA"/>
+<rect x="1128" y="146" width="232" height="10" fill="#4338CA"/>
+<text x="1140" y="146.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 5: Extract Records</text>
+<text x="1140" y="176.0" font-size="11" fill="#334155">PyMuPDF (PDF text)</text>
+<text x="1140" y="192.5" font-size="11" fill="#334155">pdfplumber (PDF tables)</text>
+<text x="1140" y="209.0" font-size="11" fill="#334155">openpyxl / xlrd (Excel)</text>
+</g>
+<path d="M 1244.0 258 L 1244.0 336" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="40" y="336" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+<rect x="40" y="336" width="232" height="28" rx="10" fill="#047857"/>
+<rect x="40" y="354" width="232" height="10" fill="#047857"/>
+<text x="52" y="354.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 10: Excel Report</text>
+<text x="52" y="384.0" font-size="11" fill="#334155">openpyxl 4-sheet report</text>
+<text x="52" y="400.5" font-size="11" fill="#334155">Keep all original cols</text>
+<text x="52" y="417.0" font-size="11" fill="#334155">Append 16 audit cols</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="312" y="336" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+<rect x="312" y="336" width="232" height="28" rx="10" fill="#B45309"/>
+<rect x="312" y="354" width="232" height="10" fill="#B45309"/>
+<text x="324" y="354.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 9: College-First Match</text>
+<text x="324" y="384.0" font-size="11" fill="#334155">Priority 1: College match</text>
+<text x="324" y="400.5" font-size="11" fill="#334155">Priority 2: Mutual check</text>
+<text x="324" y="417.0" font-size="11" fill="#334155">Priority 3: Signals</text>
+</g>
+<path d="M 312 401.0 L 272 401.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="584" y="336" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="584" y="336" width="232" height="28" rx="10" fill="#4338CA"/>
+<rect x="584" y="354" width="232" height="10" fill="#4338CA"/>
+<text x="596" y="354.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 8: Persist &amp; Approve</text>
+<text x="596" y="384.0" font-size="11" fill="#334155">Save to students table</text>
+<text x="596" y="400.5" font-size="11" fill="#334155">raw_row_data preserved</text>
+<text x="596" y="417.0" font-size="11" fill="#334155">No unique name rule</text>
+</g>
+<path d="M 584 401.0 L 544 401.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="856" y="336" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="856" y="336" width="232" height="28" rx="10" fill="#1D4ED8"/>
+<rect x="856" y="354" width="232" height="10" fill="#1D4ED8"/>
+<text x="868" y="354.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 7: User Review UI</text>
+<text x="868" y="384.0" font-size="11" fill="#334155">Inspect extracted rows</text>
+<text x="868" y="400.5" font-size="11" fill="#334155">Fix errors / confirm</text>
+<text x="868" y="417.0" font-size="11" fill="#334155">Approve or reject</text>
+</g>
+<path d="M 856 401.0 L 816 401.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="1128" y="336" width="232" height="130" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<rect x="1128" y="336" width="232" height="28" rx="10" fill="#4338CA"/>
+<rect x="1128" y="354" width="232" height="10" fill="#4338CA"/>
+<text x="1140" y="354.5" font-size="12" font-weight="700" fill="#FFFFFF">Step 6: Normalize &amp; Flag</text>
+<text x="1140" y="384.0" font-size="11" fill="#334155">Name &amp; college normalize</text>
+<text x="1140" y="400.5" font-size="11" fill="#334155">college_aliases lookup</text>
+<text x="1140" y="417.0" font-size="11" fill="#334155">Flag duplicate names</text>
+</g>
+<path d="M 1128 401.0 L 1088 401.0" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="40" y="502" width="420" height="54" rx="9" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="250.0" y="524.5" font-size="10.5" font-weight="700" fill="#4C1D95" text-anchor="middle">Gemini Fallback (Step 5 only if ambiguous)</text>
+<text x="250.0" y="539.5" font-size="10.5" font-weight="400" fill="#334155" text-anchor="middle">Never called for clean Excel or structured PDF tables</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="490" y="502" width="420" height="54" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+<text x="700.0" y="524.5" font-size="10.5" font-weight="700" fill="#881337" text-anchor="middle">Zero Silent Drops (Steps 6–7)</text>
+<text x="700.0" y="539.5" font-size="10.5" font-weight="400" fill="#334155" text-anchor="middle">Every incomplete/invalid row shows exact failure reason</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="940" y="502" width="420" height="54" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="1150.0" y="524.5" font-size="10.5" font-weight="700" fill="#064E3B" text-anchor="middle">Recoverable on Free Tier (Step 4)</text>
+<text x="1150.0" y="539.5" font-size="10.5" font-weight="400" fill="#334155" text-anchor="middle">No Redis/Celery needed — job state lives in PostgreSQL</text>
+</g>
+</svg>

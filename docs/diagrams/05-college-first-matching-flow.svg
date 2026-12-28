@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 1180" width="1380" height="1180" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="112%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1380" height="1180" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1380" height="68" rx="14" fill="#0F172A"/>
+  <rect x="0" y="48" width="1380" height="20" fill="#0F172A"/>
+  <text x="28" y="31" font-size="20" font-weight="700" fill="#FFFFFF">5. College-First Student Matching Decision Flow</text>
+  <text x="28" y="53" font-size="12.5" fill="#CBD5E1">Mandatory Priority-1 college verification precedes existing-connection check, mutual-connection verification, secondary signals, and human approval</text>
+  <g filter="url(#shadow)">
+<rect x="410" y="94" width="460" height="62" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="640.0" y="120.5" font-size="11.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">Start: Approved Student Record</text>
+<text x="640.0" y="136.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">original_name, original_college, branch, grad_year, company</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="430" y="184" width="420" height="56" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+<text x="640.0" y="207.5" font-size="11.5" font-weight="700" fill="#312E81" text-anchor="middle">Step 1: Search Candidate Profiles</text>
+<text x="640.0" y="223.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">Authorized API or user-provided profile input</text>
+</g>
+<g filter="url(#shadow)">
+<polygon points="640,256 768,300 640,344 512,300" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<text x="640" y="296.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">Any candidate</text>
+<text x="640" y="311.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">found?</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="900" y="272" width="320" height="58" rx="9" fill="#F1F5F9" stroke="#475569" stroke-width="1.8"/>
+<text x="1060.0" y="296.5" font-size="11" font-weight="700" fill="#1E293B" text-anchor="middle">USER_NOT_FOUND</text>
+<text x="1060.0" y="312.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">No connection workflow initiated</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="390" y="376" width="500" height="62" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+<text x="640.0" y="402.5" font-size="11.5" font-weight="700" fill="#312E81" text-anchor="middle">Step 2: Normalize College Names &amp; Lookup Aliases</text>
+<text x="640.0" y="418.5" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">colleges.normalized_name  +  college_aliases.normalized_alias</text>
+</g>
+<g filter="url(#shadow)">
+<polygon points="640,454 792,504 640,554 488,504" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<text x="640" y="500.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">PRIORITY 1:</text>
+<text x="640" y="515.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">College Verification</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="48" y="474" width="340" height="62" rx="9" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+<text x="218.0" y="500.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">COLLEGE_UNVERIFIED</text>
+<text x="218.0" y="516.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">-&gt; MANUAL_REVIEW_REQUIRED (never auto-match)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="900" y="474" width="440" height="62" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+<text x="1120.0" y="500.5" font-size="11" font-weight="700" fill="#881337" text-anchor="middle">COLLEGE_MISMATCH — REJECT &amp; SKIP</text>
+<text x="1120.0" y="516.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Ignore identical name/company/branch! (DB blocked)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="430" y="588" width="420" height="50" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="640.0" y="616.5" font-size="11.5" font-weight="700" fill="#064E3B" text-anchor="middle">College MATCHED  (Record method + evidence)</text>
+</g>
+<g filter="url(#shadow)">
+<polygon points="640,656 790,704 640,752 490,704" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<text x="640" y="700.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">SCENARIO 1:</text>
+<text x="640" y="715.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">Already Connected?</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="48" y="676" width="340" height="58" rx="9" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+<text x="218.0" y="700.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">STATUS_UNVERIFIED</text>
+<text x="218.0" y="716.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">-&gt; MANUAL_REVIEW_REQUIRED</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="900" y="676" width="360" height="58" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="1080.0" y="700.5" font-size="11" font-weight="700" fill="#064E3B" text-anchor="middle">ALREADY_CONNECTED</text>
+<text x="1080.0" y="716.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Stop for this student — no new request</text>
+</g>
+<g filter="url(#shadow)">
+<polygon points="640,782 790,830 640,878 490,830" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<text x="640" y="826.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">PRIORITY 2:</text>
+<text x="640" y="841.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">Mutual Connections?</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="48" y="802" width="340" height="58" rx="9" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+<text x="218.0" y="826.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">MUTUAL_CONNECTION_UNVERIFIED</text>
+<text x="218.0" y="842.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">-&gt; MANUAL_REVIEW_REQUIRED</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="900" y="802" width="360" height="58" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+<text x="1080.0" y="826.5" font-size="11" font-weight="700" fill="#881337" text-anchor="middle">MUTUAL_CONNECTION_FAILED</text>
+<text x="1080.0" y="842.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">-&gt; SKIPPED (retain exact reason)</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="370" y="916" width="540" height="58" rx="9" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="640.0" y="940.5" font-size="11" font-weight="700" fill="#1E3A8A" text-anchor="middle">Priority 3: Secondary Signals  -&gt;  matching_decision = ELIGIBLE</text>
+<text x="640.0" y="956.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Evaluate name, branch, grad_year, company as transparent JSONB evidence</text>
+</g>
+<g filter="url(#shadow)">
+<polygon points="640,992 772,1034 640,1076 508,1034" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<text x="640" y="1030.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">User approves</text>
+<text x="640" y="1045.5" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle">match?</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="120" y="1006" width="280" height="56" rx="9" fill="#F1F5F9" stroke="#475569" stroke-width="1.8"/>
+<text x="260.0" y="1029.5" font-size="11" font-weight="700" fill="#1E293B" text-anchor="middle">SKIPPED</text>
+<text x="260.0" y="1045.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Save user skip reason</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="880" y="1006" width="300" height="56" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8"/>
+<text x="1030.0" y="1029.5" font-size="11" font-weight="700" fill="#312E81" text-anchor="middle">REQUEST_PENDING</text>
+<text x="1030.0" y="1045.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Authorized API or HITL action card</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="760" y="1094" width="260" height="56" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="890.0" y="1117.5" font-size="11" font-weight="700" fill="#064E3B" text-anchor="middle">REQUEST_SENT</text>
+<text x="890.0" y="1133.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Provider ref OR user confirmed!</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1060" y="1094" width="260" height="56" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+<text x="1190.0" y="1117.5" font-size="11" font-weight="700" fill="#881337" text-anchor="middle">REQUEST_FAILED</text>
+<text x="1190.0" y="1133.0" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Log provider error &amp; retryable</text>
+</g>
+<path d="M 640 156 L 640 184" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 640 240 L 640 256" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 768 300 L 900 300" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g><rect x="812.0" y="290" width="36" height="19" rx="9.5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="830" y="303.2" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">No</text></g>
+<path d="M 640 344 L 640 376" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g><rect x="648.0" y="349" width="36" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="666" y="362.2" font-size="9.5" font-weight="600" fill="#065F46" text-anchor="middle">Yes</text></g>
+<path d="M 640 438 L 640 454" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 488 504 L 388 504" fill="none" stroke="#D97706" stroke-width="1.9" marker-end="url(#arrow-amber)"/>
+<g><rect x="394.36" y="476" width="91.28" height="19" rx="9.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/><text x="440" y="489.2" font-size="9.2" font-weight="600" fill="#92400E" text-anchor="middle">Missing/Unknown</text></g>
+<path d="M 792 504 L 900 504" fill="none" stroke="#E11D48" stroke-width="1.9" marker-end="url(#arrow-rose)"/>
+<g><rect x="815.816" y="476" width="60.368" height="19" rx="9.5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/><text x="846" y="489.2" font-size="9.2" font-weight="600" fill="#9F1239" text-anchor="middle">Different</text></g>
+<path d="M 640 554 L 640 588" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="654.968" y="560" width="50.064" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="680" y="573.2" font-size="9.2" font-weight="600" fill="#065F46" text-anchor="middle">MATCHED</text></g>
+<path d="M 640 638 L 640 656" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 490 704 L 388 704" fill="none" stroke="#D97706" stroke-width="1.9" marker-end="url(#arrow-amber)"/>
+<g><rect x="401.512" y="676" width="80.976" height="19" rx="9.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/><text x="442" y="689.2" font-size="9.2" font-weight="600" fill="#92400E" text-anchor="middle">Cannot verify</text></g>
+<path d="M 790 704 L 900 704" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="813.816" y="676" width="60.368" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="844" y="689.2" font-size="9.2" font-weight="600" fill="#065F46" text-anchor="middle">Connected</text></g>
+<path d="M 640 752 L 640 782" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g><rect x="652.24" y="756" width="79.52000000000001" height="19" rx="9.5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="692" y="769.2" font-size="9" font-weight="600" fill="#334155" text-anchor="middle">Not connected</text></g>
+<path d="M 490 830 L 388 830" fill="none" stroke="#D97706" stroke-width="1.9" marker-end="url(#arrow-amber)"/>
+<g><rect x="406.664" y="802" width="70.672" height="19" rx="9.5" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/><text x="442" y="815.2" font-size="9.2" font-weight="600" fill="#92400E" text-anchor="middle">Unavailable</text></g>
+<path d="M 790 830 L 900 830" fill="none" stroke="#E11D48" stroke-width="1.9" marker-end="url(#arrow-rose)"/>
+<g><rect x="808.664" y="802" width="70.672" height="19" rx="9.5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/><text x="844" y="815.2" font-size="9.2" font-weight="600" fill="#9F1239" text-anchor="middle">Rule Failed</text></g>
+<path d="M 640 878 L 640 916" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<g><rect x="655.544" y="886" width="44.912" height="19" rx="9.5" fill="#ECFDF5" stroke="#059669" stroke-width="1"/><text x="678" y="899.2" font-size="9.2" font-weight="600" fill="#065F46" text-anchor="middle">PASSED</text></g>
+<path d="M 640 974 L 640 992" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M 508 1034 L 400 1034" fill="none" stroke="#475569" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g><rect x="413.512" y="1008" width="80.976" height="19" rx="9.5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="454" y="1021.2" font-size="9.2" font-weight="600" fill="#334155" text-anchor="middle">Reject / Skip</text></g>
+<path d="M 772 1034 L 880 1034" fill="none" stroke="#4F46E5" stroke-width="1.9" marker-end="url(#arrow)"/>
+<g><rect x="798.968" y="1008" width="50.064" height="19" rx="9.5" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1"/><text x="824" y="1021.2" font-size="9.2" font-weight="600" fill="#312E81" text-anchor="middle">Approve</text></g>
+<path d="M 970 1062 L 970 1078 L 890 1078 L 890 1094" fill="none" stroke="#059669" stroke-width="1.9" marker-end="url(#arrow-green)"/>
+<path d="M 1090 1062 L 1090 1078 L 1190 1078 L 1190 1094" fill="none" stroke="#E11D48" stroke-width="1.9" marker-end="url(#arrow-rose)"/>
+</svg>
